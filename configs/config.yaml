@@ -1,0 +1,26 @@
+# Fixed before looking at the held-out customers.
+seed: 5293
+tfidf:
+  ngram_range: [1, 2]
+  max_features: 20000
+  min_df: 2
+  sublinear_tf: true
+  norm: l2
+  lowercase: true
+models:
+  Dummy:
+    strategy: most_frequent
+  Naive Bayes:
+    alpha: 0.5
+  Logistic regression:
+    C: 1.0
+    class_weight: balanced
+    solver: lbfgs
+    max_iter: 400
+  LightGBM:
+    n_estimators: 80
+    num_leaves: 31
+    learning_rate: 0.08
+    class_weight: balanced
+    n_jobs: 2
+    verbosity: -1

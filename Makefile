@@ -14,3 +14,16 @@ audit:
 # Requires the private CSV from the Athena sampling query.
 check-export:
 	$(PYTHON) audit_reviews.py --athena data/reviews.csv
+
+.PHONY: setup verify validate finish
+setup:
+	bash scripts/setup.sh
+
+verify:
+	uv run --locked python -m pytest -q
+
+validate:
+	bash scripts/run_pipeline.sh --reuse
+
+finish:
+	bash scripts/finish.sh

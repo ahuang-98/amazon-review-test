@@ -1,0 +1,21 @@
+{
+  "exported": 190626,
+  "duplicates_removed": 0,
+  "retained": 190626,
+  "overlapping_customers": 0,
+  "customers": {
+    "train": 147840,
+    "validation": 18484,
+    "test": 18250
+  },
+  "test_known_product": 6385,
+  "test_with_product": 18843,
+  "example": {
+    "category": "Beauty",
+    "stars": 3,
+    "words": 45,
+    "split": "train"
+  },
+  "prepared_sha256": "70d5e8b64da3be633e6fa1b0f52dfbd62d1bc8a7bb24caa8bc32c4ee602661cf",
+  "reviews_sha256": "52ca9e576e7bcdf66d2474b8815b540f6e580fb8ba1c6636a563408965cbd14f"
+}

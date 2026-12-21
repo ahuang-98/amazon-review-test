@@ -1,0 +1,35 @@
+[project]
+name = "amazon-review-sentiment"
+version = "1.0.0"
+description = "How well do review headlines and bodies predict 1–5 star ratings?"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "boto3>=1.35,<2",
+  "joblib>=1.4,<2",
+  "lightgbm==4.6.0",
+  "matplotlib>=3.9,<3.11",
+  "numpy>=2.1,<2.4",
+  "pandas>=2.2.3,<3",
+  "pyyaml>=6,<7",
+  "reportlab>=4.2,<5",
+  "scikit-learn==1.8.0",
+  "scipy>=1.14,<1.18",
+  "threadpoolctl>=3.5,<4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pypdf>=5,<7"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests", "test_reviews.py", "test_audit_reviews.py"]

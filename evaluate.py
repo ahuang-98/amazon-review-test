@@ -1,3 +1,7 @@
-# Compare logistic regression and the dummy classifier using macro-F1 on held-out reviews.
-# Plot confusion matrices for both models using the five star ratings.
-# Compare results across Beauty, Sports, Apparel and Electronics.
+"""Run the evaluate step from the project root."""
+from pathlib import Path
+
+from amazon_review_sentiment.evaluate import run
+
+if __name__ == "__main__":
+    run(Path.cwd())
