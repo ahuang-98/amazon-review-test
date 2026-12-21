@@ -1,0 +1,13 @@
+product_category,split,1,2,3,4,5
+Apparel,test,440,362,563,1145,3317
+Apparel,train,3504,2957,5043,9204,26912
+Apparel,validation,428,373,600,1166,3323
+Beauty,test,443,280,426,713,3164
+Beauty,train,3598,2133,3262,6075,26066
+Beauty,validation,426,282,396,807,3249
+Electronics,test,304,191,242,506,1847
+Electronics,train,2829,1449,1961,4250,14527
+Electronics,validation,361,180,277,552,1726
+Sports,test,404,227,398,813,3058
+Sports,train,2830,1812,3113,6672,24481
+Sports,validation,350,255,417,868,3069
