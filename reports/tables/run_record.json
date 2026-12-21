@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-12-21T00:45:49+00:00",
+  "database": "mle_v2_ah",
+  "table": "reviews_11b374acb723",
+  "region": "us-east-1",
+  "modulus": 100,
+  "mode": "boto3",
+  "queries": [
+    {
+      "name": "00a_database",
+      "bytes_scanned": 0,
+      "elapsed_ms": 590
+    },
+    {
+      "name": "00b_register",
+      "bytes_scanned": 0,
+      "elapsed_ms": 506
+    },
+    {
+      "name": "00b_verify",
+      "bytes_scanned": 7856495463,
+      "elapsed_ms": 2744
+    },
+    {
+      "name": "00c_parquet",
+      "bytes_scanned": 7856495463,
+      "elapsed_ms": 8690
+    },
+    {
+      "name": "01_check",
+      "bytes_scanned": 0,
+      "elapsed_ms": 2371
+    },
+    {
+      "name": "02_counts",
+      "bytes_scanned": 4333477284,
+      "elapsed_ms": 4415
+    },
+    {
+      "name": "03_eda",
+      "bytes_scanned": 3249600557,
+      "elapsed_ms": 3533
+    },
+    {
+      "name": "04_yearly",
+      "bytes_scanned": 16376468,
+      "elapsed_ms": 2915
+    },
+    {
+      "name": "05_sample",
+      "bytes_scanned": 3796257398,
+      "elapsed_ms": 5784
+    }
+  ],
+  "source_type": "rebuilt_parquet",
+  "tests": {
+    "passed": 55,
+    "failed": 0,
+    "skipped": 0
+  }
+}
