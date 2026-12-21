@@ -1,0 +1,2 @@
+model,reference,n_customers,replicates,delta_macro_f1,ci_lower,ci_upper
+Logistic regression,Dummy,18250,500,0.4549635159204381,0.44607799811395227,0.4639664425073059

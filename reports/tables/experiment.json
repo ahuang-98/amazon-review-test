@@ -1,0 +1,53 @@
+{
+  "selected": "Logistic regression",
+  "seed": 5293,
+  "vocabulary_size": 20000,
+  "svd_components": 32,
+  "vectorizer_seconds": 22.548282783000104,
+  "models": {
+    "Dummy": {
+      "strategy": "most_frequent"
+    },
+    "Naive Bayes": {
+      "alpha": 0.5
+    },
+    "Logistic regression": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "solver": "lbfgs",
+      "max_iter": 400
+    },
+    "LightGBM": {
+      "n_estimators": 80,
+      "num_leaves": 31,
+      "learning_rate": 0.08,
+      "class_weight": "balanced",
+      "n_jobs": 2,
+      "verbosity": -1,
+      "random_state": 5293
+    }
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 20000,
+    "min_df": 2,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "lowercase": true
+  },
+  "python": "3.13.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.9"
+  },
+  "created_utc": "2026-12-21T00:48:24.483982+00:00",
+  "prepared_sha256": "70d5e8b64da3be633e6fa1b0f52dfbd62d1bc8a7bb24caa8bc32c4ee602661cf"
+}

@@ -1,3 +1,7 @@
-# Predict 1–5 stars from the review headline and body.
-# Fit TF-IDF on the training text only, then train a logistic regression model.
-# Use DummyClassifier(strategy="most_frequent") as the baseline.
+"""Run the train step from the project root."""
+from pathlib import Path
+
+from amazon_review_sentiment.train import run
+
+if __name__ == "__main__":
+    run(Path.cwd())
